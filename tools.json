@@ -1,0 +1,26 @@
+[
+  {
+    "name": "get_weather",
+    "description": "Get current weather for a location",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "location": { "type": "string" },
+        "unit": { "type": "string", "enum": ["celsius", "fahrenheit"] }
+      },
+      "required": ["location"]
+    }
+  },
+  {
+    "name": "get_news",
+    "description": "Get latest news on a topic",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "topic": { "type": "string" },
+        "limit": { "type": "integer" }
+      },
+      "required": ["topic"]
+    }
+  }
+]
