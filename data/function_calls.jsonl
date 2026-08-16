@@ -1,2 +1,900 @@
+{"user": "Weather report for New York (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Give me 10 recent headlines about technology.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "What's the weather like in New York in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Latest AI updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 10}}}
+{"user": "Can you compute log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "What's the weather like in Tokyo in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Give me 5 recent headlines about AI.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "How is the weather in Sydney? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "celsius"}}}
+{"user": "Give me 5 recent headlines about stock market.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 5}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for Sydney, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Give me 10 recent headlines about sports.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 10}}}
+{"user": "Evaluate 10 * (5 - 3) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
 {"user": "What's the weather like in Berlin in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "I want news about politics, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 5}}}
+{"user": "What's the result of log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "What's the weather like in Paris in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "I want news about sports, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 10}}}
+{"user": "Calculate log(100).", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "What's the weather like in London in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
 {"user": "Show me the latest AI news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "What's the result of 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in Tokyo in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Show me the latest technology news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for London, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Show me the latest climate change news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "What's the result of 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "What's the weather like in Paris in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Latest climate change updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 10}}}
+{"user": "Calculate 3.14 * 10^2.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Weather report for New York (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "I want news about stock market, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 10}}}
+{"user": "Can you compute sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Weather report for Tokyo (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "I want news about stock market, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 5}}}
+{"user": "What's the result of sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "How is the weather in Berlin? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Latest stock market updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 10}}}
+{"user": "Calculate 42 / 7.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "What's the weather like in Sydney in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Give me 10 recent headlines about AI.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 10}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for New York, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Show me the latest stock market news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "What's the result of 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in Sydney in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Show me the latest climate change news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for Tokyo, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Show me the latest AI news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 10}}}
+{"user": "What's the result of 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for Tokyo, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Show me the latest sports news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Calculate 3.14 * 10^2.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Weather report for London (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Latest stock market updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "What's the result of 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "What's the weather like in New York in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Give me 3 recent headlines about politics.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Evaluate sqrt(16) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for Berlin, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Show me the latest technology news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 3}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in New York in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Show me the latest AI news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Can you compute log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for New York, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Latest sports updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Can you compute sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for London, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Show me the latest stock market news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in New York in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Give me 3 recent headlines about climate change.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "Evaluate 2 + 2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Give me the current weather for New York, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Show me the latest climate change news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for London, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Latest AI updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for Tokyo, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Show me the latest climate change news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 10}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for London, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Latest sports updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Calculate log(100).", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Weather report for Paris (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Latest technology updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Weather report for Berlin (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Show me the latest AI news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "What's the result of 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Weather report for London (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Give me 3 recent headlines about stock market.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "How is the weather in Sydney? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Latest AI updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Weather report for Tokyo (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Latest AI updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Calculate 3.14 * 10^2.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "How is the weather in Sydney? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "celsius"}}}
+{"user": "I want news about stock market, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 5}}}
+{"user": "Can you compute sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "How is the weather in Sydney? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "celsius"}}}
+{"user": "Latest stock market updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "What's the result of 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for Paris, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Latest sports updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Evaluate 10 * (5 - 3) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for Berlin, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Give me 3 recent headlines about sports.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for Paris, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Show me the latest stock market news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "Calculate 42 / 7.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "What's the weather like in London in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Latest stock market updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 5}}}
+{"user": "Can you compute 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Weather report for Berlin (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Give me 10 recent headlines about AI.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 10}}}
+{"user": "Evaluate 10 * (5 - 3) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "How is the weather in Sydney? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Give me 10 recent headlines about politics.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 10}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "How is the weather in London? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Give me 3 recent headlines about politics.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Calculate 2 + 2.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Weather report for Sydney (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "I want news about politics, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Calculate log(100).", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Weather report for Tokyo (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Give me 3 recent headlines about climate change.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "What's the result of 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for New York, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Give me 5 recent headlines about sports.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Calculate 42 / 7.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "What's the weather like in New York in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Show me the latest stock market news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 10}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for New York, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Latest sports updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 10}}}
+{"user": "Can you compute log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for Tokyo, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Latest technology updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "Can you compute 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Give me the current weather for Paris, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "I want news about AI, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Calculate 2 + 2.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Weather report for London (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Latest stock market updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 5}}}
+{"user": "Calculate log(100).", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "What's the weather like in London in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Show me the latest sports news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 10}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for London, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Show me the latest politics news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 5}}}
+{"user": "Can you compute 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "What's the weather like in New York in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "I want news about technology, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "What's the result of 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for New York, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "I want news about AI, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 10}}}
+{"user": "Calculate log(100).", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Weather report for Tokyo (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Give me 3 recent headlines about politics.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Can you compute log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "How is the weather in Sydney? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Latest climate change updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "Evaluate 3.14 * 10^2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for Paris, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Latest climate change updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "Can you compute sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "What's the weather like in Sydney in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Latest climate change updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "Can you compute 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "How is the weather in Paris? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Give me 3 recent headlines about stock market.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "Calculate 42 / 7.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Give me the current weather for New York, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Latest politics updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 5}}}
+{"user": "What's the result of sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for London, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Latest AI updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Evaluate 10 * (5 - 3) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "How is the weather in Berlin? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Give me 5 recent headlines about sports.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Can you compute sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for Paris, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "I want news about technology, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Can you compute log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for New York, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Give me 5 recent headlines about climate change.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "What's the weather like in Paris in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Latest climate change updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "What's the weather like in Paris in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Show me the latest politics news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 5}}}
+{"user": "Evaluate 10 * (5 - 3) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in Berlin in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Give me 3 recent headlines about technology.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 3}}}
+{"user": "Evaluate 3.14 * 10^2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "What's the weather like in Paris in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Latest climate change updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "What's the result of log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Weather report for Sydney (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "celsius"}}}
+{"user": "Show me the latest stock market news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 10}}}
+{"user": "What's the result of 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "What's the weather like in New York in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Latest stock market updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 10}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Weather report for Berlin (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Show me the latest climate change news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 10}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for Tokyo, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Show me the latest AI news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for New York, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "I want news about stock market, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 10}}}
+{"user": "Evaluate sqrt(16) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for Sydney, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Show me the latest sports news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "How is the weather in Sydney? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "celsius"}}}
+{"user": "Give me 3 recent headlines about politics.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for Tokyo, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Show me the latest technology news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 3}}}
+{"user": "Evaluate 3.14 * 10^2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for Paris, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Give me 3 recent headlines about sports.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Can you compute sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Weather report for Sydney (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "I want news about politics, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Calculate 3.14 * 10^2.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "How is the weather in Sydney? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "celsius"}}}
+{"user": "Give me 10 recent headlines about climate change.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 10}}}
+{"user": "What's the result of sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for Sydney, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "I want news about politics, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 5}}}
+{"user": "Can you compute 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "How is the weather in Sydney? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "I want news about sports, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "How is the weather in New York? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Show me the latest AI news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Can you compute 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "How is the weather in Tokyo? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Latest sports updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Evaluate 3.14 * 10^2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Weather report for Paris (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Give me 10 recent headlines about stock market.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 10}}}
+{"user": "Can you compute 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "What's the weather like in New York in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "I want news about sports, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "What's the result of 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Weather report for Tokyo (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "I want news about climate change, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 10}}}
+{"user": "What's the result of log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for Paris, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Give me 5 recent headlines about climate change.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "Can you compute 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "What's the weather like in London in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "I want news about technology, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 3}}}
+{"user": "Evaluate sqrt(16) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "How is the weather in London? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Give me 3 recent headlines about politics.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "What's the result of 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Weather report for Paris (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Show me the latest climate change news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "Can you compute 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "What's the weather like in Tokyo in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Give me 5 recent headlines about technology.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "What's the result of log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "How is the weather in Tokyo? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "I want news about technology, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Evaluate 2 + 2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "What's the weather like in London in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Show me the latest stock market news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "Calculate 2 + 2.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "How is the weather in Berlin? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Give me 3 recent headlines about politics.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Evaluate sqrt(16) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "What's the weather like in Paris in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Show me the latest AI news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "How is the weather in New York? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "I want news about politics, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 5}}}
+{"user": "Evaluate sqrt(16) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Weather report for Sydney (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Latest technology updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 3}}}
+{"user": "Evaluate 3.14 * 10^2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Weather report for Berlin (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Give me 10 recent headlines about sports.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 10}}}
+{"user": "Calculate 2 + 2.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "How is the weather in Berlin? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Give me 5 recent headlines about technology.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "What's the result of log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Weather report for Sydney (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Give me 5 recent headlines about technology.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "Evaluate 3.14 * 10^2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Weather report for New York (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Give me 10 recent headlines about sports.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 10}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for Berlin, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Give me 5 recent headlines about technology.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "Calculate 2 + 2.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Weather report for Berlin (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "I want news about stock market, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 5}}}
+{"user": "Evaluate 2 + 2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "How is the weather in Sydney? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "I want news about climate change, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "What's the result of sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "What's the weather like in Tokyo in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Show me the latest technology news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for New York, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Latest sports updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Evaluate 3.14 * 10^2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Weather report for Tokyo (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Latest AI updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 10}}}
+{"user": "Evaluate 42 / 7 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Give me the current weather for London, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "I want news about climate change, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 10}}}
+{"user": "Calculate 2 + 2.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Weather report for Paris (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Give me 5 recent headlines about technology.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "Can you compute 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "What's the weather like in Tokyo in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Show me the latest sports news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "What's the result of 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in Sydney in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "celsius"}}}
+{"user": "Show me the latest stock market news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 10}}}
+{"user": "Can you compute sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Weather report for London (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Latest climate change updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "What's the weather like in Sydney in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "I want news about stock market, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "What's the weather like in Paris in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Give me 10 recent headlines about stock market.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 10}}}
+{"user": "Calculate log(100).", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "What's the weather like in London in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Show me the latest politics news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "What's the weather like in New York in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Show me the latest sports news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Evaluate 3.14 * 10^2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "What's the weather like in Paris in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "I want news about technology, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 3}}}
+{"user": "Evaluate 42 / 7 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Weather report for Sydney (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "I want news about stock market, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "Evaluate sqrt(16) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "What's the weather like in London in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Show me the latest politics news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Evaluate 42 / 7 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Weather report for Berlin (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Give me 5 recent headlines about stock market.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 5}}}
+{"user": "Calculate log(100).", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "What's the weather like in London in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Latest climate change updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "Evaluate sqrt(16) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Weather report for Berlin (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "I want news about stock market, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "Can you compute 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "What's the weather like in New York in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "I want news about stock market, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "Calculate 42 / 7.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "What's the weather like in London in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Latest stock market updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 5}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "How is the weather in Tokyo? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Latest politics updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Can you compute 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "How is the weather in Berlin? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Give me 3 recent headlines about sports.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Evaluate sqrt(16) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Weather report for Berlin (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "I want news about stock market, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 5}}}
+{"user": "What's the result of log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for Tokyo, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Give me 10 recent headlines about stock market.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 10}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for Sydney, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Give me 5 recent headlines about politics.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 5}}}
+{"user": "What's the result of sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "How is the weather in New York? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "I want news about politics, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 10}}}
+{"user": "What's the result of 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "How is the weather in New York? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Give me 3 recent headlines about climate change.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "What's the result of log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for New York, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Show me the latest sports news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Weather report for Sydney (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "celsius"}}}
+{"user": "Give me 10 recent headlines about technology.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Evaluate 10 * (5 - 3) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for Paris, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Give me 3 recent headlines about politics.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Evaluate 10 * (5 - 3) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in London in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "I want news about sports, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "What's the weather like in Tokyo in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "I want news about AI, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Can you compute 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for New York, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Give me 3 recent headlines about stock market.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "Calculate 2 + 2.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Give me the current weather for Sydney, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "I want news about technology, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "Can you compute 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "How is the weather in Tokyo? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Latest AI updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "How is the weather in New York? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Show me the latest politics news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Weather report for Tokyo (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Latest stock market updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "Can you compute sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "How is the weather in Paris? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Give me 3 recent headlines about climate change.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "Evaluate sqrt(16) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "How is the weather in Tokyo? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Latest technology updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 3}}}
+{"user": "Calculate 3.14 * 10^2.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for Sydney, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "celsius"}}}
+{"user": "Show me the latest AI news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "How is the weather in Berlin? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Give me 3 recent headlines about climate change.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "Can you compute 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "How is the weather in Sydney? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "celsius"}}}
+{"user": "Show me the latest stock market news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 5}}}
+{"user": "What's the result of 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "How is the weather in Sydney? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Show me the latest climate change news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "Calculate 42 / 7.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Weather report for New York (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Show me the latest technology news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "What's the result of 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Give me the current weather for New York, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Give me 5 recent headlines about technology.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "What's the result of 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "What's the weather like in Paris in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Give me 3 recent headlines about climate change.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "How is the weather in New York? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Give me 5 recent headlines about sports.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Weather report for Berlin (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "I want news about stock market, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for Sydney, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Give me 5 recent headlines about sports.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Can you compute log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "How is the weather in Berlin? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Latest politics updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Evaluate 2 + 2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "What's the weather like in London in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Show me the latest AI news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 10}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Weather report for Berlin (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Show me the latest climate change news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "Evaluate 42 / 7 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "What's the weather like in Tokyo in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Show me the latest technology news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Evaluate 2 + 2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "What's the weather like in New York in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Give me 5 recent headlines about politics.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 5}}}
+{"user": "Can you compute 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Give me the current weather for New York, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Latest AI updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Can you compute 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "How is the weather in London? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "I want news about climate change, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "Can you compute 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "How is the weather in Paris? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Latest stock market updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 5}}}
+{"user": "Can you compute sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "What's the weather like in Paris in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Latest politics updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 10}}}
+{"user": "Can you compute sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Weather report for Paris (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Give me 10 recent headlines about technology.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Evaluate 3.14 * 10^2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "How is the weather in London? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "I want news about AI, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Calculate 42 / 7.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Weather report for New York (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Show me the latest technology news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in New York in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Show me the latest sports news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Calculate 3.14 * 10^2.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Weather report for London (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Latest AI updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Calculate log(100).", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Weather report for Paris (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Give me 3 recent headlines about AI.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "What's the result of 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for Tokyo, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "I want news about technology, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "Evaluate 2 + 2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Weather report for Sydney (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "celsius"}}}
+{"user": "Latest climate change updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "Can you compute log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for New York, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "I want news about politics, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 10}}}
+{"user": "What's the result of log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "What's the weather like in New York in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Latest climate change updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "Can you compute log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Weather report for Paris (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "I want news about sports, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Calculate log(100).", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "How is the weather in Tokyo? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "I want news about stock market, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 5}}}
+{"user": "Calculate 42 / 7.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "What's the weather like in Tokyo in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "I want news about sports, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Can you compute 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "How is the weather in Berlin? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Give me 10 recent headlines about technology.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in New York in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Latest sports updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 10}}}
+{"user": "Evaluate 42 / 7 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "What's the weather like in London in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Give me 5 recent headlines about climate change.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "How is the weather in Sydney? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "I want news about sports, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for London, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "I want news about AI, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 10}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Weather report for Tokyo (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "I want news about technology, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 3}}}
+{"user": "Calculate 2 + 2.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "How is the weather in Paris? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Latest sports updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 10}}}
+{"user": "Can you compute 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Weather report for Tokyo (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Latest stock market updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 10}}}
+{"user": "Can you compute 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "How is the weather in New York? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Show me the latest technology news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in Berlin in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Latest technology updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "How is the weather in Tokyo? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Give me 5 recent headlines about politics.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 5}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in Paris in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Show me the latest sports news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Weather report for Tokyo (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Latest technology updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Evaluate 42 / 7 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Weather report for New York (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Latest AI updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Evaluate 2 + 2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Give me the current weather for Sydney, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Latest AI updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "What's the result of sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for Tokyo, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Give me 3 recent headlines about sports.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in Paris in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Show me the latest AI news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Calculate 3.14 * 10^2.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Weather report for London (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Show me the latest sports news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Can you compute 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "How is the weather in Berlin? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "I want news about climate change, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Weather report for Berlin (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Latest politics updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 10}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for London, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Latest sports updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "What's the result of 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Weather report for New York (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "I want news about politics, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 5}}}
+{"user": "Can you compute sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for Paris, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "I want news about AI, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in Paris in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Latest sports updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Can you compute sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for Berlin, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "I want news about sports, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Can you compute 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Give me the current weather for Paris, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Give me 10 recent headlines about climate change.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 10}}}
+{"user": "What's the result of log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "How is the weather in Berlin? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "I want news about technology, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for Sydney, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "I want news about politics, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 5}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "How is the weather in Berlin? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Show me the latest sports news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 10}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in New York in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Latest climate change updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "What's the result of sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "How is the weather in Berlin? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Give me 10 recent headlines about sports.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 10}}}
+{"user": "What's the result of 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "How is the weather in Berlin? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Show me the latest politics news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Can you compute log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for London, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "I want news about technology, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 3}}}
+{"user": "What's the result of 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "What's the weather like in Berlin in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Latest AI updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "How is the weather in London? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Give me 10 recent headlines about AI.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 10}}}
+{"user": "What's the result of log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Weather report for London (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "I want news about technology, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "Can you compute 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "What's the weather like in New York in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Give me 10 recent headlines about stock market.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 10}}}
+{"user": "What's the result of log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for Tokyo, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Latest climate change updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for Paris, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Show me the latest sports news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 10}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "How is the weather in London? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Show me the latest AI news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "What's the result of 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "What's the weather like in Berlin in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Show me the latest climate change news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 10}}}
+{"user": "What's the result of 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "What's the weather like in London in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Give me 3 recent headlines about technology.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 3}}}
+{"user": "Can you compute log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "What's the weather like in New York in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Show me the latest AI news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Can you compute 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "How is the weather in Sydney? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "I want news about sports, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Evaluate sqrt(16) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for London, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "I want news about politics, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for Tokyo, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Show me the latest technology news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "Evaluate 10 * (5 - 3) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for Sydney, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "celsius"}}}
+{"user": "Give me 10 recent headlines about politics.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 10}}}
+{"user": "Calculate 3.14 * 10^2.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for London, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "I want news about technology, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Calculate log(100).", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "How is the weather in London? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Show me the latest sports news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Calculate 42 / 7.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Give me the current weather for London, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Give me 5 recent headlines about AI.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Calculate log(100).", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for Berlin, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Latest stock market updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Weather report for Sydney (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Show me the latest technology news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Can you compute 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Weather report for Sydney (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "I want news about technology, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "How is the weather in Tokyo? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Show me the latest sports news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Can you compute 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for Sydney, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "celsius"}}}
+{"user": "I want news about technology, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 3}}}
+{"user": "Evaluate 42 / 7 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Give me the current weather for London, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Show me the latest politics news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "What's the result of log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for Paris, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "I want news about sports, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Evaluate 3.14 * 10^2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "What's the weather like in Sydney in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "celsius"}}}
+{"user": "Give me 5 recent headlines about AI.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Evaluate 3.14 * 10^2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Weather report for Paris (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Latest stock market updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "Calculate 2 + 2.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Give me the current weather for Sydney, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Latest politics updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 10}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Weather report for New York (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Give me 5 recent headlines about AI.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Evaluate 10 * (5 - 3) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "How is the weather in Berlin? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Show me the latest technology news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "Can you compute 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "What's the weather like in Tokyo in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Show me the latest technology news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 3}}}
+{"user": "Calculate 42 / 7.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Weather report for Paris (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Show me the latest AI news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Evaluate 42 / 7 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Give me the current weather for New York, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Give me 5 recent headlines about stock market.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 5}}}
+{"user": "Evaluate 10 * (5 - 3) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "How is the weather in Sydney? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "celsius"}}}
+{"user": "Give me 5 recent headlines about AI.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Evaluate sqrt(16) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Weather report for Sydney (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Show me the latest stock market news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "Calculate 2 + 2.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Give me the current weather for Sydney, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Latest technology updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "What's the result of 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for Paris, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Give me 10 recent headlines about politics.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 10}}}
+{"user": "What's the result of 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for London, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Latest AI updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 10}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Give me the current weather for Berlin, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Give me 5 recent headlines about sports.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Evaluate 3.14 * 10^2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "What's the weather like in Berlin in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Give me 10 recent headlines about climate change.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 10}}}
+{"user": "What's the result of 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "How is the weather in Berlin? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Latest AI updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Evaluate 3.14 * 10^2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for Berlin, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "I want news about politics, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 10}}}
+{"user": "Can you compute 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Weather report for Berlin (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "I want news about climate change, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "Can you compute 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Weather report for London (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Show me the latest politics news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 10}}}
+{"user": "Can you compute log(100)?", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Weather report for New York (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "I want news about technology, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "Can you compute 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Give me the current weather for Berlin, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "I want news about AI, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Can you compute 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Weather report for Paris (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Give me 5 recent headlines about AI.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Calculate log(100).", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "How is the weather in Tokyo? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Show me the latest AI news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "How is the weather in New York? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Give me 5 recent headlines about stock market.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 5}}}
+{"user": "Can you compute 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for Tokyo, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Give me 10 recent headlines about stock market.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 10}}}
+{"user": "What's the result of sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for New York, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Show me the latest politics news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 10}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "What's the weather like in New York in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Show me the latest climate change news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 10}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in Paris in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Latest climate change updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "Can you compute sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "What's the weather like in Tokyo in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Give me 5 recent headlines about AI.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Can you compute sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "Give me the current weather for New York, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Give me 10 recent headlines about technology.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "What's the result of 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "How is the weather in London? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "Latest stock market updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 5}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Weather report for Sydney (fahrenheit).", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Show me the latest technology news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 5}}}
+{"user": "Evaluate 42 / 7 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "What's the weather like in London in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "fahrenheit"}}}
+{"user": "I want news about sports, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Evaluate 2 + 2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Weather report for Berlin (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Show me the latest politics news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 5}}}
+{"user": "Can you compute 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "How is the weather in Paris? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Latest climate change updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 10}}}
+{"user": "What's the result of sqrt(16)?", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "What's the weather like in Berlin in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Show me the latest sports news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "How is the weather in Berlin? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Latest climate change updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 10}}}
+{"user": "Evaluate log(100) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for Paris, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Give me 3 recent headlines about climate change.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "Evaluate 2 + 2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "How is the weather in New York? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "I want news about climate change, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 10}}}
+{"user": "Can you compute 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Give me the current weather for London, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Latest technology updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 3}}}
+{"user": "What's the result of 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "How is the weather in Sydney? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "I want news about politics, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "What's the result of 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "How is the weather in Sydney? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Show me the latest AI news, up to 10 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 10}}}
+{"user": "Can you compute 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "How is the weather in Tokyo? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "I want news about climate change, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "Evaluate 3.14 * 10^2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for Paris, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "Give me 10 recent headlines about climate change.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 10}}}
+{"user": "Evaluate 10 * (5 - 3) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "How is the weather in Paris? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "I want news about sports, no more than 5 items.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Calculate 2 + 2.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Give me the current weather for London, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "I want news about technology, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in New York in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "fahrenheit"}}}
+{"user": "Latest politics updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 10}}}
+{"user": "Can you compute 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Weather report for New York (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "I want news about politics, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 10}}}
+{"user": "Can you compute 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Weather report for New York (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Latest politics updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Calculate log(100).", "assistant": {"name": "calculate", "arguments": {"expression": "log(100)"}}}
+{"user": "Give me the current weather for Sydney, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Latest climate change updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "Evaluate sqrt(16) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "What's the weather like in Tokyo in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Latest technology updates, limit 10.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Can you compute 42 / 7?", "assistant": {"name": "calculate", "arguments": {"expression": "42 / 7"}}}
+{"user": "Give me the current weather for Tokyo, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Latest stock market updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "stock market", "limit": 3}}}
+{"user": "Calculate 3.14 * 10^2.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "What's the weather like in New York in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Latest AI updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Evaluate 3.14 * 10^2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for Sydney, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "I want news about climate change, no more than 10 items.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 10}}}
+{"user": "Evaluate 2 + 2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "How is the weather in Tokyo? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "Latest AI updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Calculate 2 + 2.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "What's the weather like in Sydney in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "fahrenheit"}}}
+{"user": "Give me 3 recent headlines about sports.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 3}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "What's the weather like in Paris in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Give me 10 recent headlines about technology.", "assistant": {"name": "get_news", "arguments": {"topic": "technology", "limit": 10}}}
+{"user": "Calculate 10 * (5 - 3).", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Weather report for New York (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "New York", "unit": "celsius"}}}
+{"user": "Latest climate change updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 5}}}
+{"user": "Can you compute 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for Tokyo, use fahrenheit.", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "fahrenheit"}}}
+{"user": "Latest AI updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 5}}}
+{"user": "Can you compute 2 + 2?", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "How is the weather in Paris? Use celsius units.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "celsius"}}}
+{"user": "I want news about politics, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Can you compute 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "How is the weather in Paris? Use fahrenheit units.", "assistant": {"name": "get_weather", "arguments": {"location": "Paris", "unit": "fahrenheit"}}}
+{"user": "Show me the latest AI news, up to 3 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "AI", "limit": 3}}}
+{"user": "Calculate 2 + 2.", "assistant": {"name": "calculate", "arguments": {"expression": "2 + 2"}}}
+{"user": "Give me the current weather for Sydney, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Sydney", "unit": "celsius"}}}
+{"user": "Give me 5 recent headlines about politics.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 5}}}
+{"user": "Evaluate 10 * (5 - 3) for me.", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "What's the weather like in Tokyo in celsius?", "assistant": {"name": "get_weather", "arguments": {"location": "Tokyo", "unit": "celsius"}}}
+{"user": "I want news about politics, no more than 3 items.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 3}}}
+{"user": "Evaluate 3.14 * 10^2 for me.", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}
+{"user": "Give me the current weather for Berlin, use celsius.", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "celsius"}}}
+{"user": "Latest sports updates, limit 5.", "assistant": {"name": "get_news", "arguments": {"topic": "sports", "limit": 5}}}
+{"user": "Calculate sqrt(16).", "assistant": {"name": "calculate", "arguments": {"expression": "sqrt(16)"}}}
+{"user": "What's the weather like in Berlin in fahrenheit?", "assistant": {"name": "get_weather", "arguments": {"location": "Berlin", "unit": "fahrenheit"}}}
+{"user": "Latest climate change updates, limit 3.", "assistant": {"name": "get_news", "arguments": {"topic": "climate change", "limit": 3}}}
+{"user": "What's the result of 10 * (5 - 3)?", "assistant": {"name": "calculate", "arguments": {"expression": "10 * (5 - 3)"}}}
+{"user": "Weather report for London (celsius).", "assistant": {"name": "get_weather", "arguments": {"location": "London", "unit": "celsius"}}}
+{"user": "Show me the latest politics news, up to 5 articles.", "assistant": {"name": "get_news", "arguments": {"topic": "politics", "limit": 5}}}
+{"user": "What's the result of 3.14 * 10^2?", "assistant": {"name": "calculate", "arguments": {"expression": "3.14 * 10^2"}}}

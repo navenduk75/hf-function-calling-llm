@@ -36,7 +36,7 @@ def main():
         for s in out_lines:
             f.write(json.dumps(s) + "\n")
 
-    print(f"Wrote", len(out_lines), "samples")
+    print(f"Wrote", len(out_lines), "formatted samples to", OUT_PATH)
 
 if __name__ == "__main__":
     main()

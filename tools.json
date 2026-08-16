@@ -22,5 +22,16 @@
       },
       "required": ["topic"]
     }
+  },
+  {
+    "name": "calculate",
+    "description": "Evaluate a math expression",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "expression": { "type": "string" }
+      },
+      "required": ["expression"]
+    }
   }
 ]
