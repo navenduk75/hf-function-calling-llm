@@ -115,8 +115,8 @@ Useful flags: `--max-samples N` for a quick smoke test, `--eval-frac` to change 
 ## 6. Publish to Hugging Face (optional)
 
 ```bash
-uv run huggingface-cli login
-uv run huggingface-cli upload <your-username>/function-calling-lora outputs/function-calling-lora . --exclude "checkpoint-*/*"
+hf auth login
+hf upload navenduk75/qwen2.5-3b-function-calling-lora outputs/function-calling-lora . --exclude "checkpoint-*/*"
 ```
 
 Excludes training checkpoints and pushes only the adapter files plus the model card in
