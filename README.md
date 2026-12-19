@@ -1,5 +1,7 @@
 # hf-function-calling-llm
 
+**Published adapter: [navenduk75/qwen2.5-3b-function-calling-lora](https://huggingface.co/navenduk75/qwen2.5-3b-function-calling-lora)**
+
 Fine-tunes [Qwen/Qwen2.5-3B-Instruct](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) with a LoRA
 adapter to reliably turn natural-language requests into structured tool/function calls, using a
 synthetic dataset generated locally (no external data needed).
@@ -114,7 +116,7 @@ Useful flags: `--max-samples N` for a quick smoke test, `--eval-frac` to change 
 
 ## 6. Publish to Hugging Face (optional)
 
-Published adapter: [navenduk75/qwen2.5-3b-function-calling-lora](https://huggingface.co/navenduk75/qwen2.5-3b-function-calling-lora)
+**Published adapter: [navenduk75/qwen2.5-3b-function-calling-lora](https://huggingface.co/navenduk75/qwen2.5-3b-function-calling-lora)**
 
 ```bash
 hf auth login
