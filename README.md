@@ -114,6 +114,8 @@ Useful flags: `--max-samples N` for a quick smoke test, `--eval-frac` to change 
 
 ## 6. Publish to Hugging Face (optional)
 
+Published adapter: [navenduk75/qwen2.5-3b-function-calling-lora](https://huggingface.co/navenduk75/qwen2.5-3b-function-calling-lora)
+
 ```bash
 hf auth login
 hf upload navenduk75/qwen2.5-3b-function-calling-lora outputs/function-calling-lora . --exclude "checkpoint-*/*"
